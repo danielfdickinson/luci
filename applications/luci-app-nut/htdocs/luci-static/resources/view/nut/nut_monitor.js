@@ -15,7 +15,6 @@ function ESIFlags(o) {
 	return o;
 }
 
-
 function MonitorUserOptions(s) {
 		let o
 
